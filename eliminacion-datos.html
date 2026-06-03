@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eliminación de datos — Zamdix</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#16213F; --navy:#0C1430; --teal:#0E9488; --teal-soft:#5EEAD4;
+    --amber:#D97706; --paper:#FBFAF7; --line:#E7E3DA; --muted:#5B6478;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Hanken Grotesk',sans-serif;color:var(--ink);background:var(--paper);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:0 auto;padding:0 24px}
+  header{background:linear-gradient(135deg,var(--navy),var(--ink));color:#fff;padding:72px 0 56px;margin-bottom:48px}
+  .mark{display:flex;align-items:center;gap:14px;margin-bottom:34px}
+  .mark .z{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--teal-soft),#22D3EE);color:var(--navy);font-family:'Fraunces',serif;font-weight:600;font-size:28px;display:flex;align-items:center;justify-content:center}
+  .mark span{font-weight:600;letter-spacing:.04em;font-size:18px}
+  header h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(32px,6vw,48px);line-height:1.05;letter-spacing:-.01em}
+  header p{margin-top:18px;color:#B9C2DB;font-size:15px}
+  h2{font-family:'Fraunces',serif;font-weight:600;font-size:24px;margin:40px 0 14px}
+  p,li{color:#2C3447}
+  ol{margin:14px 0 14px 22px}
+  li{margin-bottom:10px}
+  a{color:var(--teal);text-decoration:none;border-bottom:1px solid transparent}
+  a:hover{border-bottom-color:var(--teal)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 30px;margin:24px 0;box-shadow:0 1px 3px rgba(12,20,48,.04)}
+  .card h2{margin-top:0}
+  .status{display:flex;align-items:center;gap:10px;background:#EAFBF7;border-radius:10px;padding:14px 18px;margin-top:16px;font-size:15px;color:#0B5;font-weight:600}
+  .dot{width:10px;height:10px;border-radius:50%;background:#10B981}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--teal),#0EA5A0);color:#fff;font-weight:600;padding:13px 26px;border-radius:10px;margin-top:18px}
+  .btn:hover{border-bottom-color:transparent;opacity:.92}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:32px 0 64px;color:var(--muted);font-size:14px}
+  code{background:#0C1430;color:#5EEAD4;padding:2px 8px;border-radius:6px;font-size:14px}
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="mark"><div class="z">Z</div><span>ZAMDIX</span></div>
+      <h1>Eliminación de datos de usuario</h1>
+      <p>Tu derecho a que borremos tu información personal.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p>En Zamdix puedes solicitar en cualquier momento la eliminación de tu cuenta y de los datos
+    personales asociados. A continuación te explicamos cómo hacerlo.</p>
+
+    <div class="card">
+      <h2>Opción 1 — Desde tu cuenta de Zamdix</h2>
+      <ol>
+        <li>Inicia sesión en la plataforma.</li>
+        <li>Ve a <strong>Configuración → Cuenta → Eliminar cuenta</strong>.</li>
+        <li>Confirma la solicitud. Procesaremos la eliminación dentro de los plazos indicados abajo.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>Opción 2 — Desde Facebook</h2>
+      <p>Si te registraste usando el inicio de sesión con Facebook, puedes revocar el acceso desde:
+      <strong>Facebook → Configuración → Apps y sitios web → Zamdix → Eliminar</strong>. Facebook nos
+      enviará automáticamente la solicitud de eliminación y daremos de baja tus datos asociados.</p>
+    </div>
+
+    <div class="card">
+      <h2>Opción 3 — Por correo</h2>
+      <p>Escríbenos a <a href="mailto:privacidad@zamdix.com">privacidad@zamdix.com</a> desde el correo
+      asociado a tu cuenta, con el asunto <em>"Solicitud de eliminación de datos"</em>.</p>
+      <a class="btn" href="mailto:privacidad@zamdix.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20datos">Solicitar eliminación</a>
+    </div>
+
+    <h2>¿Qué eliminamos y en qué plazo?</h2>
+    <p>Eliminamos tu perfil, credenciales y datos personales asociados a tu cuenta dentro de un plazo
+    máximo de <strong>30 días</strong>. Podemos conservar cierta información el tiempo mínimo que la
+    ley exija (por ejemplo, registros tributarios o de facturación), tras lo cual también se elimina.</p>
+
+    <h2>Estado de tu solicitud</h2>
+    <p>Cuando la solicitud llega a través de Facebook, recibirás un código de confirmación con el que
+    puedes consultar el estado, por ejemplo: <code>https://api.zamdix.com/auth/facebook/data-deletion/status?id=CÓDIGO</code></p>
+    <div class="status"><span class="dot"></span> Sistema de eliminación de datos: operativo</div>
+  </main>
+
+  <footer class="wrap">
+    © 2026 Zamdix · <a href="/legal/privacidad">Política de privacidad</a> ·
+    <a href="mailto:privacidad@zamdix.com">privacidad@zamdix.com</a>
+  </footer>
+</body>
+</html>
